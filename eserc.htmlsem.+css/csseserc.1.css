@@ -1,0 +1,21 @@
+.Esempio1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    font-weight: 900;
+}
+h2 {
+    color: yellow;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-weight: 900;
+}
+.Esempio2 {
+    color: yellow;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
+
+.Esempio3 {
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ color: yellow;
+color: rgba(200,200, 150, 125);}
+ .nav1{
+    background-repeat: no-repeat
+;background-image: url(aulab.jpg);; }
